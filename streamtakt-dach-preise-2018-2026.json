@@ -1,0 +1,126 @@
+{
+  "title": "Streaming-Preisentwicklung im DACH-Raum 2018–2026",
+  "subtitle": "Empirische Analyse monatlicher Vollkosten für Live-Sport, Bundesliga, Champions League & lineares HD-TV",
+  "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "series": [
+    {
+      "id": "de_sport_kombi",
+      "name": "Deutschland: Sport-Vollausstattung (Sky/WOW + DAZN + Prime)",
+      "currency": "EUR",
+      "monthly": [
+        34.99,
+        39.99,
+        41.98,
+        49.98,
+        64.97,
+        74.97,
+        83.97,
+        87.97,
+        89.97
+      ],
+      "annual2026": 1079.64,
+      "cagrPct": 12.5
+    },
+    {
+      "id": "at_sport_kombi",
+      "name": "Österreich: Live-Sport & TV (Sky X / Sky AT + DAZN + Canal+)",
+      "currency": "EUR",
+      "monthly": [
+        29.99,
+        34.99,
+        38.99,
+        44.99,
+        54.99,
+        64.98,
+        69.98,
+        74.98,
+        79.98
+      ],
+      "annual2026": 959.76,
+      "cagrPct": 13
+    },
+    {
+      "id": "ch_sport_kombi",
+      "name": "Schweiz: Blue Sport + Sky Show / DAZN CH + Teleboy/Zattoo",
+      "currency": "CHF",
+      "monthly": [
+        39.9,
+        44.9,
+        49.9,
+        54.9,
+        62.8,
+        69.8,
+        74.8,
+        79.8,
+        84.8
+      ],
+      "annual2026": 1017.6,
+      "cagrPct": 9.9
+    },
+    {
+      "id": "de_linear_ott",
+      "name": "Deutschland: Lineares HD-TV (Waipu Perfect / Zattoo Ultimate / MagentaTV)",
+      "currency": "EUR",
+      "monthly": [
+        9.99,
+        9.99,
+        12.99,
+        12.99,
+        13.99,
+        14.99,
+        14.99,
+        14.99,
+        15.99
+      ],
+      "annual2026": 191.88,
+      "cagrPct": 6.1
+    }
+  ],
+  "benchmarks": [
+    {
+      "provider": "DAZN Unlimited (DE, Monatsabo)",
+      "price2018": "9,99 €",
+      "price2026": "44,99 €",
+      "increasePct": "+350 %",
+      "notes": "Jahresabo 34,99 €/Monat; zwei parallele Streams meist eingeschränkt"
+    },
+    {
+      "provider": "WOW Live-Sport (DE, Monatsabo)",
+      "price2018": "29,99 € (Sky Ticket)",
+      "price2026": "44,99 € + 5,99 € Premium",
+      "increasePct": "+70 %",
+      "notes": "Full-HD 1080p50 & 2 Streams erfordern Premium-Aufpreis"
+    },
+    {
+      "provider": "Amazon Prime Video (DE/AT)",
+      "price2018": "7,99 €",
+      "price2026": "8,99 €",
+      "increasePct": "+12,5 %",
+      "notes": "Hält exklusives Dienstagsspiel der UEFA Champions League"
+    },
+    {
+      "provider": "Swisscom Blue Sport (CH, Standard)",
+      "price2018": "29,90 CHF (Teleclub)",
+      "price2026": "34,90–49,90 CHF",
+      "increasePct": "+40 %",
+      "notes": "Abhängig von 12-Monats-Bindung und Swisscom-TV-Basis"
+    },
+    {
+      "provider": "Waipu.tv Perfect Plus (DE)",
+      "price2018": "9,99 €",
+      "price2026": "14,99 €",
+      "increasePct": "+50 %",
+      "notes": "Lineares TV + Mediatheken, ohne Bundesliga/CL-Pay-TV"
+    }
+  ]
+}
